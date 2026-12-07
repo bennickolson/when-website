@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0d0f10">
+    <meta name="description" content="Get help with WHEN. subscriptions, restoring purchases, roster backups and app issues.">
+    <title>Support — WHEN.</title>
+    <style>
+      :root { color-scheme: dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0d0f10; color: #f5f6f3; line-height: 1.65; --lime: #d8ff36; --muted: #b7bdb5; --panel: #171b19; --line: #363b35; }
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: max(24px, env(safe-area-inset-top)) max(22px, env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom)) max(22px, env(safe-area-inset-left)); }
+      main { max-width: 760px; margin: 0 auto; }
+      header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; }
+      .brand { color: #f5f6f3; text-decoration: none; font-size: 28px; font-weight: 850; letter-spacing: -1px; }
+      .brand span, a { color: var(--lime); }
+      .eyebrow { color: var(--lime); text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; font-weight: 700; }
+      h1 { margin: 48px 0 10px; font-size: clamp(2.25rem, 8vw, 3.8rem); line-height: 1.08; letter-spacing: -.045em; }
+      h2 { margin: 0 0 8px; font-size: 1.18rem; line-height: 1.35; }
+      p { margin: 10px 0; }
+      .intro, .muted { color: var(--muted); }
+      .intro { font-size: 1.08rem; max-width: 650px; }
+      .section { margin-top: 28px; padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
+      .section p, .section li { color: var(--muted); }
+      ul { padding-left: 1.25rem; margin: 10px 0 0; }
+      li { margin: 8px 0; }
+      .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+      .button { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; padding: 10px 15px; border: 1px solid #4c5735; border-radius: 12px; background: #20261b; color: var(--lime); font-weight: 650; text-decoration: none; }
+      .button:hover { border-color: var(--lime); }
+      a { text-underline-offset: 3px; overflow-wrap: anywhere; }
+      a:focus-visible { outline: 2px solid var(--lime); outline-offset: 5px; }
+      .contact { border-color: #4c5735; }
+      footer { margin-top: 38px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
+      @media (max-width: 420px) { body { padding-left: 18px; padding-right: 18px; } .section { padding: 18px; } header .eyebrow { text-align: right; } }
+      @media print { :root { color-scheme: light; background: white; color: black; } .section { background: white; } .muted, .intro, .section p, .section li { color: #333; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <a class="brand" href="./index.html" aria-label="WHEN. home">WHEN<span>.</span></a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </header>
+      <p class="eyebrow">Help with WHEN.</p>
+      <h1>How can we help?</h1>
+      <p class="intro">Your roster and Time Off are stored on your device. Subscription access and roster backups are separate: restoring a purchase does not restore roster data.</p>
+
+      <section class="section" aria-labelledby="subscription-help">
+        <h2 id="subscription-help">Manage or cancel a subscription</h2>
+        <p>Subscriptions are managed by the store account used to subscribe. Open the matching store’s subscription settings to review renewal details or cancel. Deleting WHEN. does not cancel a subscription; access normally continues through the paid period.</p>
+        <div class="actions">
+          <a class="button" href="https://apps.apple.com/account/subscriptions">Apple subscription settings</a>
+          <a class="button" href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="restore-help">
+        <h2 id="restore-help">Restore subscription access</h2>
+        <p>In WHEN., open <strong>Settings → WHEN. Together</strong> and choose <strong>Restore Purchases</strong>. Use the same Apple Account or Google Play account that made the purchase. Restoring checks subscription access; it does not restore rosters, transfer purchases between stores or cancel a subscription.</p>
+        <p>If access still doesn’t appear, check the store account and subscription status, then email support with your device platform and the message shown in WHEN. Never send your store password or payment details.</p>
+      </section>
+
+      <section class="section" aria-labelledby="backup-help">
+        <h2 id="backup-help">Export a roster backup</h2>
+        <p>Open <strong>Settings → Data &amp; Backup</strong>, then choose <strong>Download backup (.json)</strong>. On iPhone, use the share sheet to save the file to Files or another location you control. Store it somewhere private: a backup can contain personal roster information.</p>
+        <p>Backups contain roster data, not subscription access. Keep a copy before removing the app or clearing its data; WHEN. cannot remotely recover records stored only on your device.</p>
+      </section>
+
+      <section class="section" aria-labelledby="issue-help">
+        <h2 id="issue-help">Report an issue</h2>
+        <p>Email <a href="mailto:bennickolson@hotmail.com">bennickolson@hotmail.com</a> and include:</p>
+        <ul>
+          <li>Your device model and whether you use iOS or Android.</li>
+          <li>Your WHEN. app version, if available.</li>
+          <li>What you expected, what happened and the steps to reproduce it.</li>
+          <li>A screenshot of the issue, if it helps and does not reveal private information.</li>
+        </ul>
+        <p>Do not email passwords, payment card details or a roster backup unless support specifically explains why it is needed. Support cannot see or change your locally saved roster.</p>
+        <div class="actions">
+          <a class="button" href="mailto:bennickolson@hotmail.com?subject=WHEN.%20Support">Email WHEN. Support</a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="terms-help">
+        <h2 id="terms-help">Terms and privacy</h2>
+        <p>Read how WHEN. handles local roster data and subscription information, or review Apple’s standard terms.</p>
+        <div class="actions">
+          <a class="button" href="./privacy.html">Privacy Policy</a>
+          <a class="button" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>
+        </div>
+      </section>
+
+      <section class="section contact" aria-labelledby="contact-help">
+        <h2 id="contact-help">Contact</h2>
+        <p>For support or privacy questions, email <a href="mailto:bennickolson@hotmail.com">bennickolson@hotmail.com</a>.</p>
+      </section>
+
+      <footer>
+        <a href="./index.html">WHEN. home</a> ·
+        <a href="./privacy.html">Privacy Policy</a> ·
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use — Apple Standard EULA</a>
+      </footer>
+    </main>
+  </body>
+</html>
